@@ -1,4 +1,4 @@
-# 타이핑 마스터 고! (Typing Master GO)
+# 타이핑 마스터 고! (Typing Master Go)
 **프로그래머를 위한 타이핑 연습 사이트**
 
 ![image](https://user-images.githubusercontent.com/65846992/215261270-ac32bd1d-7b58-4210-8721-52fec5d4fb02.png)
